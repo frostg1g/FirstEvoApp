@@ -1,13 +1,17 @@
-import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import {
+  Component,
+} from '@angular/core';
+import {ComponentBComponent} from "./component-b/component-b.component";
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
   templateUrl: './app.component.html',
+  imports: [
+    ComponentBComponent
+  ],
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'FirstEvoApp';
+  text = "hello"
 }
